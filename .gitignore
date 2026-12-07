@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environment variants
+.env.*
+
+# Saved ML models & datasets (Phases 2-3)
+*.parquet
+*.pkl
+*.joblib
+data/
